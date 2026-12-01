@@ -8,6 +8,7 @@
 ## Локальный запуск тестов
 
 ```bash
+Commit changes
 pip install -r requirements.txt
 pytest -v --cov=calculator --cov-report=term-missing
 ```
